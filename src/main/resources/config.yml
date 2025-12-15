@@ -1,0 +1,64 @@
+# LogixPets Configuration File
+# A comprehensive pet management plugin
+
+settings:
+  # Maximum number of pets a player can own
+  max-pets-per-player: 10
+  
+  # Pet behavior settings
+  pet-follow-distance: 50.0
+  pet-teleport-distance: 50.0
+  pet-sit-distance: 3.0
+  
+  # Auto-save interval in seconds (300 = 5 minutes)
+  auto-save-interval: 300
+  
+  # Leveling system
+  enable-leveling: true
+  enable-experience-gain: true
+  experience-on-kill: 10.0
+  experience-on-walk: 0.1
+  
+  # Pet protection
+  pet-invulnerable: true
+  pet-pvp: false
+  
+  # Display settings
+  show-pet-names: true
+  pet-name-format: "&6Lvl. {level}\n&{color}{name}"
+  
+  # Features
+  allow-pet-riding: true
+  
+  # Maximum number of pets that can be spawned at the same time
+  max-active-pets: 1
+  
+  # GUI settings
+  gui:
+    title: "&8[&6LogixPets&8]"
+    size: 54
+  
+  # Enabled pet types (leave empty to enable all)
+  enabled-pet-types: []
+
+messages:
+  prefix: "&8[&6LogixPets&8] &7"
+  pet-spawned: "&aYour pet has been spawned!"
+  pet-despawned: "&cYour pet has been despawned."
+  pet-not-found: "&cPet not found!"
+  pet-created: "&aYou have created a new pet: &6{type}"
+  pet-deleted: "&cPet deleted: &6{name}"
+  pet-renamed: "&aPet renamed to: &6{name}"
+  pet-sitting: "&aYour pet is now sitting."
+  pet-standing: "&aYour pet is now standing."
+  pet-teleported: "&aYour pet has been teleported to you."
+  pet-called: "&aYou called your pet!"
+  no-permission: "&cYou don't have permission to do that!"
+  max-pets-reached: "&cYou have reached the maximum number of pets!"
+  invalid-pet-type: "&cInvalid pet type: &6{type}"
+  pet-list-header: "&6--- Your Pets ---"
+  pet-list-item: "&7- &6{name} &7(&{color}{type}&7) &8[Lv {level}]"
+  no-pets: "&cYou don't have any pets!"
+  pet-leveled-up: "&a&lYour pet leveled up to level {level}!"
+  pet-experience-gained: "&7+{amount} XP"
+

@@ -1,0 +1,64 @@
+name: LogixPets
+version: '1.0-SNAPSHOT'
+main: com.sanamo.logixPets.LogixPets
+api-version: '1.21'
+author: LogixPets
+description: A comprehensive pet management plugin with beautiful GUI and extensive customization
+
+commands:
+  pet:
+    description: Main command for pet management
+    usage: /pet [subcommand]
+    aliases: [pets, pet]
+    permission: logixpets.use
+    permission-message: You don't have permission to use this command!
+  petsconfig:
+    description: Admin command for pet configuration and management
+    usage: /petsconfig [subcommand]
+    aliases: [petconfig, pconfig]
+    permission: logixpets.admin
+    permission-message: You don't have permission to use this command!
+
+permissions:
+  logixpets.*:
+    description: All LogixPets permissions
+    default: op
+    children:
+      logixpets.use: true
+      logixpets.create: true
+      logixpets.spawn: true
+      logixpets.despawn: true
+      logixpets.delete: true
+      logixpets.rename: true
+      logixpets.customize: true
+      logixpets.admin: true
+  logixpets.use:
+    description: Basic permission to use pet commands
+    default: true
+  logixpets.create:
+    description: Permission to create new pets
+    default: true
+  logixpets.spawn:
+    description: Permission to spawn pets
+    default: true
+  logixpets.despawn:
+    description: Permission to despawn pets
+    default: true
+  logixpets.delete:
+    description: Permission to delete pets
+    default: true
+  logixpets.rename:
+    description: Permission to rename pets
+    default: true
+  logixpets.customize:
+    description: Permission to customize pets (size, color, etc.)
+    default: true
+  logixpets.admin:
+    description: Admin permission (reload, etc.)
+    default: op
+  logixpets.admin.unlock:
+    description: Permission to unlock pets for players
+    default: op
+  logixpets.admin.edit:
+    description: Permission to edit other players' pets
+    default: op
